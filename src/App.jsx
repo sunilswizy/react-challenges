@@ -1,12 +1,10 @@
 import './App.css'
-import Rating from './components/rating.component'
+import ApplicationForm from './components/form.component'
 
 function App() {
 
   return (
-    <>
-      <Rating />
-    </>
+    <ApplicationForm />
   )
 }
 
